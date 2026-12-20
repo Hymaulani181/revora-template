@@ -1,0 +1,77 @@
+{
+ "v": 1,
+ "template": [
+  {
+   "id": "jalan-malam",
+   "n": "Jalan malam",
+   "c": "Perjalanan",
+   "s": 5,
+   "w": 1080,
+   "h": 1920,
+   "d": 10
+  },
+  {
+   "id": "resep-kilat",
+   "n": "Resep kilat",
+   "c": "Kuliner",
+   "s": 4,
+   "w": 1080,
+   "h": 1920,
+   "d": 11.1
+  },
+  {
+   "id": "anak-bulu",
+   "n": "Anak bulu",
+   "c": "Hewan",
+   "s": 4,
+   "w": 1080,
+   "h": 1350,
+   "d": 8.1
+  },
+  {
+   "id": "surat-kecil",
+   "n": "Surat kecil",
+   "c": "Kata",
+   "s": 2,
+   "w": 1080,
+   "h": 1920,
+   "d": 11.7
+  },
+  {
+   "id": "tiga-dua-satu",
+   "n": "Tiga dua satu",
+   "c": "Ketukan",
+   "s": 5,
+   "w": 1080,
+   "h": 1920,
+   "d": 6.7
+  },
+  {
+   "id": "katalog-toko",
+   "n": "Katalog toko",
+   "c": "Bisnis",
+   "s": 4,
+   "w": 1080,
+   "h": 1920,
+   "d": 8.8
+  },
+  {
+   "id": "pagi-produktif",
+   "n": "Pagi produktif",
+   "c": "Harian",
+   "s": 4,
+   "w": 1080,
+   "h": 1920,
+   "d": 9.7
+  },
+  {
+   "id": "cerita-wayang",
+   "n": "Cerita wayang",
+   "c": "Budaya",
+   "s": 4,
+   "w": 1080,
+   "h": 1920,
+   "d": 13.3
+  }
+ ]
+}
